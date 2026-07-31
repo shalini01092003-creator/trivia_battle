@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="screen1" >
+        <h3>Player Setup</h3>
+        <input id="player1" placeholder="Enter first player name">
+        <input id="player2" placeholder="Enter Second player name">
+        <p id="error"></p>
+        <button id="startGame">Start Game</button>
+    </div>
+
+    <div id="Screen2">
+        <h3>Category Selection </h3>
+        <p>Round :</p>
+        <p id="roundNo"></p>
+        <div id="catSelection">
+            <label for="Category">Select your Category</label>
+            <select name="Categories" id="Category">
+                <option id='music' value="music">Music</option>
+                <option id='Science' value="science">Science</option>
+                <option id='Art and Literature' value="arts_and_literature">Art and Literature</option>
+                <option id='Sports and Leisure' value="sports_leisure">Sports and Leisure</option>
+                <option id='Film and TV' value="film_and_tv">Film and TV</option>
+                <option id='General Knowledge' value="General Knowledge">General Knowledge</option>
+            </select>
+        </div>
+        <button id="btn">press</button>
+        <!-- <button id="startRound">Start Round</button> -->
+    </div>
+    <div id="Screen3">
+        <p>Your turn :</p>
+        <p id="turn"></p>
+        <p>Round :</p>
+        <p id="round"></p>
+        <p> Category :</p>
+        <p id="cat"></p>
+        <p>Difficulty :</p>
+        <p id="diff"></p>
+        <P>Question :</P>
+        <p id="ques"></p>
+        <p>Options :</p>
+        <div id="options">
+            <button id="op1"></button>
+            <button id="op2"></button>
+            <button id="op3"></button>
+            <button id="op4"></button>
+        </div>
+        <p id="msg"></p>
+        <p>Scores :</p>
+        <p id="scores"></p>
+        <button id="nextBtn">Next question</button>
+    </div>
+    <div id="screen4">
+        <h3>Round Summary and Decision</h3>
+        <button id="nextRound">Next Round</button>
+        <button id="gameQuit">End Game</button>
+    </div>
+    <div id="Screen5">
+        <p id="player_1"></p>
+        <p id="score1"></p>
+        <p id="player_2"></p>
+        <p id="score2"></p>
+        <p id="win"></p>
+    </div>
+    <script src='script.js'></script>
+</body>
+</html>
